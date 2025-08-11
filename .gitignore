@@ -1,0 +1,15 @@
+# ROS相关
+/build/
+/devel/
+/install/
+/logs/
+.catkin_tools/
+
+# IDE相关
+.vscode/
+
+# 其他
+*.swp
+*~
+.DS_Store
+

@@ -1,0 +1,5 @@
+<launch>
+  <include file="$(find visual_slam)/launch/camera.launch"/>
+  <node name="visual_slam_node" pkg="visual_slam" type="visual_slam_node" output="screen"/>
+  <node name="rviz" pkg="rviz" type="rviz" args="-d $(find visual_slam)/rviz/slam.rviz"/>
+</launch>
